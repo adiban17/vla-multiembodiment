@@ -1,6 +1,6 @@
 """Phase 6 checks: the adaptation regimes (frozen vs full fine-tuning vs LoRA). Written before the code.
 
-Gate (docs/spec.md, Phase 6, plus the user's Phase 6 request):
+Gate (Phase 6):
 - trainable counts printed: about 0.44M LoRA parameters in DINOv2, about 22M for full fine-tuning;
 - a forward pass on 2 images on CPU for both modes;
 - LoRA at step 0 equals the frozen model (its B matrices start at zero);

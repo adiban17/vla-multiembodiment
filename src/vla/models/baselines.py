@@ -1,4 +1,4 @@
-"""The two per-robot baselines (docs/spec.md "Baselines"). Each trains on ONE robot.
+"""The two per-robot baselines. Each trains on ONE robot.
 
     BC-MLP      no pretrained vision at all: frames t-1 and t, resized to 64x64, flattened with
                 the state into a 3-layer MLP (512 wide). Trained from scratch. ~12.9M parameters.

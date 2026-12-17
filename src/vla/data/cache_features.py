@@ -32,7 +32,7 @@ from vla.data.normalize import compute_robot_stats, save_stats
 from vla.data.shards import read_meta, read_shards, write_meta
 
 FEATURE_SHAPE = (65, 384)
-SPEC_VISION_GB = 2.5  # docs/spec.md estimate for ~50k frames
+SPEC_VISION_GB = 2.5  # design-time estimate for ~50k frames
 ENCODE_CHUNK = 1024   # frames handed to encode_fn at a time
 
 

@@ -5,12 +5,11 @@ PushT (2-D actions) and FetchPush (4-D actions), trained by behavior cloning on 
 Frozen DINOv2-small (vision) and MiniLM (language) feed a ~15M-parameter transformer that outputs
 16-step action chunks. The research questions compare three ways to tell the model which robot
 it drives (learned token, FiLM, separate heads), and full fine-tuning against LoRA for the
-vision encoder, with BC-MLP and ResNet-18 baselines. The full design is in `docs/spec.md`;
-read the relevant section before starting a phase.
+vision encoder, with BC-MLP and ResNet-18 baselines.
 
 The user is new to Claude Code, Python packaging and robotics: explain what you do in simple words.
 
-## Constraints (these override docs/spec.md)
+## Constraints
 - **Mac = CPU only.** The laptop is an M1 Mac with no NVIDIA GPU. On the Mac, run only small
   CPU tests. **Never use the `"mps"` device**; use `vla.utils.runtime.get_device()`, which
   returns `"cuda"` or `"cpu"`.
@@ -42,7 +41,7 @@ The user is new to Claude Code, Python packaging and robotics: explain what you 
 3. **One `preprocess_image()`** (in `src/vla/models/encoders.py`) is shared by feature caching,
    training and evaluation. Never write a second copy of image preprocessing.
 4. **Write each phase's checks before its code**, as tests in `tests/` or scripts, using the gate
-   from the roadmap in `docs/spec.md`. Then implement until they pass.
+   from the roadmap. Then implement until they pass.
 5. **Training images come from the evaluation renderer only.** FetchPush training images must be
    rendered with EGL on Kaggle; PushT training images come from the LeRobot dataset. Mac-rendered
    images are debug-only (save them under `runs/debug/`). Every dataset's `meta.json` records

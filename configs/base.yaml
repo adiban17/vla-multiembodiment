@@ -1,4 +1,4 @@
-# Shared defaults for every run (docs/spec.md "Training recipe"). Values are the spec's.
+# Shared defaults for every run (training recipe).
 # Pick a variant with group overrides, change any value with a dotted override, e.g.
 #   python -m vla.train cond=token seed=1 train.steps=5000
 # Groups: cond (configs/cond/), adapt (configs/adapt/), baseline (configs/baseline/), size (configs/size/).
@@ -29,7 +29,7 @@ encoder:            # DINOv2 adaptation (Phase 6); configs/adapt/ sets these. Mi
   lora_dropout: 0.05
   lora_targets: [q_proj, k_proj, v_proj]   # query, key, value of all 12 blocks (transformers 5 names)
 
-bc:                 # baselines only (docs/spec.md "Baselines"); configs/baseline/ sets these
+bc:                 # baselines only; configs/baseline/ sets these
   image_size: 64    # frames are resized to this by preprocess_image() inside the model
   hidden: 512       # MLP head: 3 Linear layers, this wide
   pretrained: true  # ResNet-18: start from the ImageNet weights
@@ -56,7 +56,7 @@ train:
   amp: true                 # fp16 autocast + GradScaler, CUDA only (T4 has no bf16)
   save_checkpoint: true
 
-eval:                       # closed-loop rollouts of the final model (docs/spec.md "Evaluation protocol")
+eval:                       # closed-loop rollouts of the final model (evaluation protocol)
   enabled: true
   n_episodes: 50            # per robot
   seed_start: 100000        # env seeds 100000..100049, the same for every run

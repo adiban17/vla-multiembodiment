@@ -1,4 +1,4 @@
-"""Closed-loop rollout evaluation (docs/spec.md "Evaluation protocol").
+"""Closed-loop rollout evaluation (evaluation protocol).
 
 Every policy faces the same 50 starting states per robot: env seeds 100000-100049. The loop:
 

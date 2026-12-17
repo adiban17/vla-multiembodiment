@@ -1,4 +1,4 @@
-# Baseline: BC-MLP from scratch (docs/spec.md "Baselines"). No pretrained vision at all:
+# Baseline: BC-MLP from scratch. No pretrained vision at all:
 # frames t-1 and t are resized to 64x64, flattened with the state, into a 3-layer MLP (512 wide).
 # Trains on one robot: add robot=pusht or robot=fetch. Spec table: batch 128, lr 1e-3.
 data:

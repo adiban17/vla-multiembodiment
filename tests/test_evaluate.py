@@ -1,6 +1,6 @@
 """Phase 4 checks: the rollout evaluation harness. Written before the code.
 
-Gate (docs/spec.md, Phase 4): the scripted expert scores its known rate through the harness, a
+Gate (Phase 4): the scripted expert scores its known rate through the harness, a
 random policy scores about 0%, and evaluation sees exactly what training saw.
 """
 

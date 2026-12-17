@@ -1,6 +1,6 @@
 """Phase 7 checks: scripts/aggregate.py (results CSV, statistics, README tables). Written before the code.
 
-Gate (docs/spec.md, Phase 7): every README number traces to a run ID. These checks use fake W&B run
+Gate (Phase 7): every README number traces to a run ID. These checks use fake W&B run
 objects, so they need no network and no W&B key.
 """
 

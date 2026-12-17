@@ -1,6 +1,6 @@
 """Phase 5 checks: the two per-robot baselines (BC-MLP and ResNet-18 BC). Written before the code.
 
-Gate (docs/spec.md, Phase 5): both baselines overfit one batch; parameter counts printed; they use
+Gate (Phase 5): both baselines overfit one batch; parameter counts printed; they use
 the same chunks, loss, normalization and evaluation as the main model; the queue builds the 12
 baseline runs. Plus the FetchPush "already solved at the start" check (scripts/fetch_start_check.py).
 
